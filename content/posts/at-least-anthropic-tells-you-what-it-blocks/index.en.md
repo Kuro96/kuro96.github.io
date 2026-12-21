@@ -8,15 +8,13 @@ categories: AI
 date: '2026-12-21T11:30:00+08:00'
 draft: false
 cover:
-  image: anthropic-vs-openai-en.png
-  relative: true
+  image: posts/at-least-anthropic-tells-you-what-it-blocks/anthropic-vs-openai-en.png
+  relative: false
   alt: 'Comparison table between Anthropic Dec 18 policy and OpenAI Dec 5 account termination.'
   caption: 'Anthropic publishes the boundary; OpenAI terminates silently and closes the door.'
 images:
-  - anthropic-vs-openai-en.png
+  - posts/at-least-anthropic-tells-you-what-it-blocks/anthropic-vs-openai-en.png
 ---
-
-[中文版 →](/posts/at-least-anthropic-tells-you-what-it-blocks-zh/)
 
 Everyone on Hacker News is angry at Anthropic today. Verne’s [*Goodbye, Anthropic*](https://verne.sh/goodbye-anthropic/) hit the front page after Anthropic announced it will block LLM pretraining work on its next Opus model. Half the comments say some version of *“easy to leave when OpenAI has Astra.”*
 

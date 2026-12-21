@@ -3,7 +3,9 @@ title: "Kurolatz's Blog"
 pagination.pagerSize: 6
 theme: "PaperMod"
 hasCJKLanguage: true
-languageCode: zh-Hans-CN
+
+defaultContentLanguage: zh
+defaultContentLanguageInSubdir: false
 
 enableRobotsTXT: true
 buildDrafts: false
@@ -22,6 +24,7 @@ params:
   DateFormat: "January 2, 2006"
   defaultTheme: auto # dark, light
   disableThemeToggle: false
+  displayFullLangName: true
 
   ShowReadingTime: true
   ShowShareButtons: false
@@ -62,24 +65,51 @@ params:
 
 enableEmoji: true
 
-menu:
-  main:
-    - identifier: archives
-      name: '所有文章'
-      url: /archives/
-      weight: 10
-    - identifier: categories
-      name: 文章类别
-      url: /categories/
-      weight: 20
-    - identifier: search
-      name: 搜索
-      url: /search/
-      weight: 30
-    - identifier: repo
-      name: Github
-      url: https://github.com/Kuro96/kuro96.github.io
-      weight: 40
+languages:
+  zh:
+    languageCode: zh-Hans-CN
+    languageName: 中文
+    weight: 1
+    menus:
+      main:
+        - identifier: archives
+          name: '所有文章'
+          url: /archives/
+          weight: 10
+        - identifier: categories
+          name: 文章类别
+          url: /categories/
+          weight: 20
+        - identifier: search
+          name: 搜索
+          url: /search/
+          weight: 30
+        - identifier: repo
+          name: Github
+          url: https://github.com/Kuro96/kuro96.github.io
+          weight: 40
+  en:
+    languageCode: en-US
+    languageName: English
+    weight: 2
+    menus:
+      main:
+        - identifier: archives
+          name: 'Archives'
+          url: /archives/
+          weight: 10
+        - identifier: categories
+          name: 'Categories'
+          url: /categories/
+          weight: 20
+        - identifier: search
+          name: 'Search'
+          url: /search/
+          weight: 30
+        - identifier: repo
+          name: Github
+          url: https://github.com/Kuro96/kuro96.github.io
+          weight: 40
 
 pygmentsUseClasses: false
 markup:

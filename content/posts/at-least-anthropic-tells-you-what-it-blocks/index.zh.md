@@ -8,15 +8,13 @@ categories: AI
 date: '2026-12-21T11:30:00+08:00'
 draft: false
 cover:
-  image: anthropic-vs-openai-zh.png
-  relative: true
+  image: posts/at-least-anthropic-tells-you-what-it-blocks/anthropic-vs-openai-zh.png
+  relative: false
   alt: 'Anthropic 12 月 18 日新规与 OpenAI 12 月 5 日黑箱封号对比图'
   caption: 'Anthropic 把红线写在明面；OpenAI 静默处决后彻底关门。'
 images:
-  - anthropic-vs-openai-zh.png
+  - posts/at-least-anthropic-tells-you-what-it-blocks/anthropic-vs-openai-zh.png
 ---
-
-[English →](/posts/at-least-anthropic-tells-you-what-it-blocks/)
 
 今天 HN 热榜第一是《[再见，Anthropic](https://verne.sh/goodbye-anthropic/)》——作者累计给 Anthropic 付了 $5,945.90，因反感官方 12 月 18 日公告限制下一代 Opus 参与 LLM 预训练，直接退订删 App。评论区一片声音在说“正好转去用 OpenAI / Astra”。
 
