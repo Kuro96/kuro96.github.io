@@ -16,7 +16,7 @@ images:
   - posts/at-least-anthropic-tells-you-what-it-blocks/anthropic-vs-openai-zh.png
 ---
 
-刚刷到今天 HN 榜一那篇《[再见，Anthropic](https://verne.sh/goodbye-anthropic/)》，下面一堆人在说干脆转 OpenAI / Astra。先叠个甲，Anthropic 我自己也极其讨厌，那套动不动教用户能聊什么不能聊什么的做派我根本不会碰。发这个也不是替谁说话，就是提醒一下最近在用 OpenAI 或者准备切过去的朋友，别踩我两周前刚踩过的坑。
+刚刷到今天 HN 榜一那篇[Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/)，下面一堆人在说干脆转 OpenAI / Astra。先叠个甲，Anthropic 我自己也极其讨厌，那套动不动教用户能聊什么不能聊什么的做派我根本不会碰。发这个也不是替谁说话，就是提醒一下最近在用 OpenAI 或者准备切过去的朋友，别踩我两周前刚踩过的坑。
 
 我这个 OpenAI 账号用了十个月，前后订阅花了 $1,520（最早一个月 $20，后来三个月 $100，最近半年都是 $200）。12 月 5 号那天，我拿 Codex 订阅送的官方 API credits，走标准 `https://api.openai.com/v1/chat/completions` 调 `gpt-6.2-astra`，给自己的一个开源小项目（[cooperative-answering](https://github.com/Kuro96/cooperative-answering)，评测脚本在[这里](https://github.com/Kuro96/cooperative-answering-benchmark)）跑 Promptfoo 双盲打分。
 
