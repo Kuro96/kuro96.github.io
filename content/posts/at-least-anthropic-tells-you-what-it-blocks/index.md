@@ -20,6 +20,8 @@ images:
 
 Everyone on Hacker News is angry at Anthropic today. Verne’s [*Goodbye, Anthropic*](https://verne.sh/goodbye-anthropic/) hit the front page after Anthropic announced it will block LLM pretraining work on its next Opus model. Half the comments say some version of *“easy to leave when OpenAI has Astra.”*
 
+To be clear: this is not a defense of Anthropic. I find their paternalistic, controlling behavior intolerable and refuse to touch their products. The point is that fleeing one hostile gatekeeper straight into OpenAI is just trading an overt wall for a silent guillotine.
+
 Before you move your workflow to OpenAI, consider how the other side actually operates.
 
 Over the past ten months, I paid OpenAI **$1,520** in personal subscriptions: one month at $20, three months at $100, and six months at $200. My Codex subscription also came with official promotional API credits.
@@ -67,6 +69,8 @@ I had to hardcode a validator (`assertAllowedJudge` in `src/config/settings.js`)
 ![Dec 5 pairwise.js terminal log showing HTTP 429 access_terminated alongside assertAllowedJudge code blocking OpenAI judges.](evidence-log-and-guard.png)
 
 *Top: verbatim Dec 5 run log across three concurrent judges. Bottom: hardcoded guard added to prevent other users from hitting the same ban.*
+
+The takeaway: do not trust either closed gatekeeper with critical workflows. Use open-weight models and multi-provider alternatives with portable credentials and data instead.
 
 ---
 
